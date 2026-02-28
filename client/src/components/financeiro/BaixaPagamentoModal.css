@@ -1,0 +1,21 @@
+.baixa-modal {
+  max-width: 500px;
+}
+
+.info-lancamento {
+  background: #f8fafc;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.info-lancamento p {
+  margin: 5px 0;
+  font-size: 0.95rem;
+}
+
+.info-lancamento strong {
+  color: #475569;
+  min-width: 100px;
+  display: inline-block;
+}

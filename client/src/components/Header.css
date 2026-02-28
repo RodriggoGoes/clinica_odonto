@@ -1,0 +1,33 @@
+.Header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.Header h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header-buttons button {
+  padding: 8px 16px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #fff;
+  color: #4CAF50;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.header-buttons button:hover {
+  background-color: #e0e0e0;
+}

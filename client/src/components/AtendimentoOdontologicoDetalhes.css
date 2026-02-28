@@ -1,0 +1,93 @@
+.procedimento-item {
+  display: flex;
+  gap: 15px;
+  padding: 15px;
+  background: #f8fafc;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.procedimento-simbolo {
+  width: 50px;
+  height: 50px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  flex-shrink: 0;
+}
+
+.procedimento-info {
+  flex: 1;
+}
+
+.procedimento-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.face-badge {
+  background: #cbd5e1;
+  color: #1e293b;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+}
+
+.status-badge {
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.status-badge.nao-tratado {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.status-badge.tratado {
+  background: #dbeafe;
+  color: #3b82f6;
+}
+
+.procedimento-nome {
+  color: #1e293b;
+  font-size: 1rem;
+  margin-bottom: 8px;
+}
+
+.procedimento-obs {
+  background: white;
+  padding: 10px;
+  border-radius: 6px;
+  border-left: 3px solid #3b82f6;
+  margin-top: 8px;
+}
+
+.obs-label {
+  font-weight: 600;
+  color: #475569;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.procedimento-obs p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.empty-message {
+  text-align: center;
+  color: #666;
+  padding: 20px;
+  font-style: italic;
+}

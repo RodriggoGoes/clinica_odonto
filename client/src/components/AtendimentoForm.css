@@ -1,0 +1,458 @@
+.AtendimentoForm {
+  max-width: 900px;
+  margin: 20px auto;
+  padding: 20px;
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+.AtendimentoForm h2 {
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 30px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid var(--light-bg);
+}
+
+/* Seção de busca */
+.paciente-search-section {
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+}
+
+.paciente-search-section h3 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.search-input-group {
+  display: flex;
+  gap: 10px;
+}
+
+.search-input {
+  flex: 1;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+}
+
+.search-button {
+  padding: 12px 24px;
+  background: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.search-button:hover {
+  background: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+/* Preview do paciente */
+.paciente-preview {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background: white;
+  border-radius: var(--border-radius);
+  margin-top: 15px;
+  border-left: 4px solid var(--success-color);
+}
+
+.paciente-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.paciente-nome {
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.paciente-cpf {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.confirm-button {
+  padding: 8px 16px;
+  background: var(--success-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.confirm-button:hover {
+  background: #219a52;
+  transform: translateY(-2px);
+}
+
+/* Header do paciente selecionado */
+.paciente-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  margin-bottom: 20px;
+}
+
+.paciente-badge {
+  margin-bottom: 10px;
+}
+
+.paciente-id-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+  margin-right: 5px;
+}
+
+.paciente-id {
+  font-family: monospace;
+  background: rgba(255,255,255,0.2);
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.paciente-dados h3 {
+  margin: 0 0 10px 0;
+  font-size: 1.3rem;
+}
+
+.paciente-tags {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  background: rgba(255,255,255,0.2);
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Formulário */
+.atendimento-container {
+  padding: 20px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.form-control:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+textarea.form-control {
+  resize: vertical;
+  min-height: 100px;
+}
+
+/* Tabs */
+.tabs-container {
+  margin: 20px 0;
+  border: 1px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.tabs {
+  display: flex;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 12px;
+  background: none;
+  border: none;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+  font-weight: 500;
+  color: #666;
+  transition: var(--transition);
+}
+
+.tabs button.active {
+  color: var(--secondary-color);
+  border-bottom-color: var(--secondary-color);
+  background: white;
+}
+
+.tab-content {
+  padding: 20px;
+  background: white;
+}
+
+/* Procedimentos e Tratamentos */
+.procedimento-item,
+.tratamento-item {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+}
+
+.tratamento-valores {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  grid-column: span 2;
+}
+
+.add-button {
+  width: 100%;
+  padding: 10px;
+  background: var(--light-bg);
+  border: 2px dashed #ccc;
+  border-radius: var(--border-radius);
+  color: #666;
+  cursor: pointer;
+  transition: var(--transition);
+  margin: 10px 0;
+}
+
+.add-button:hover {
+  border-color: var(--secondary-color);
+  color: var(--secondary-color);
+  background: #e8f4fd;
+}
+
+/* Fichas Psicológicas */
+.fichas-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.ficha-button {
+  padding: 10px 20px;
+  background: var(--light-bg);
+  border: none;
+  border-radius: var(--border-radius);
+  color: var(--dark-text);
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.ficha-button:hover {
+  background: var(--secondary-color);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.ficha-form-container {
+  margin: 20px 0;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+  border: 2px solid var(--secondary-color);
+}
+
+/* Cards de fichas registradas */
+.fichas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.ficha-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.ficha-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow);
+  border-color: var(--secondary-color);
+}
+
+.ficha-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 15px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.ficha-tipo {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.ficha-data {
+  font-size: 0.85rem;
+  opacity: 0.9;
+}
+
+.ficha-body {
+  padding: 15px;
+}
+
+.ficha-body p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+}
+
+.ficha-body strong {
+  color: var(--primary-color);
+}
+
+.empty-fichas {
+  text-align: center;
+  padding: 30px;
+  color: #666;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+  border: 2px dashed #ccc;
+}
+
+/* Mensagens */
+.error-message {
+  background: #fee;
+  color: var(--danger-color);
+  padding: 12px;
+  border-radius: var(--border-radius);
+  margin: 10px 0;
+  border-left: 4px solid var(--danger-color);
+}
+
+.success-message {
+  background: #e8f5e9;
+  color: var(--success-color);
+  padding: 12px;
+  border-radius: var(--border-radius);
+  margin: 10px 0;
+  border-left: 4px solid var(--success-color);
+}
+
+/* Botões de ação */
+.form-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 2px solid var(--light-bg);
+}
+
+.btn-primary,
+.btn-secondary {
+  flex: 1;
+  padding: 12px 24px;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.btn-secondary {
+  background: var(--light-bg);
+  color: var(--dark-text);
+}
+
+.btn-secondary:hover {
+  background: #bdc3c7;
+  transform: translateY(-2px);
+}
+
+/* Utilitários */
+.mt-4 {
+  margin-top: 20px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .AtendimentoForm {
+    padding: 15px;
+  }
+
+  .search-input-group {
+    flex-direction: column;
+  }
+
+  .paciente-preview {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .tabs {
+    flex-direction: column;
+  }
+
+  .procedimento-item,
+  .tratamento-item {
+    grid-template-columns: 1fr;
+  }
+
+  .tratamento-valores {
+    grid-template-columns: 1fr;
+  }
+
+  .fichas-buttons {
+    flex-direction: column;
+  }
+
+  .fichas-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,128 @@
+
+/* Estilização do contêiner principal do formulário */
+.anamnese-form-container {
+  max-width: 896px; /* Equivalente a max-w-4xl */
+  margin: 0 auto;
+  padding: 24px; /* Equivalente a p-6 */
+  background-color: #ffffff; /* Cor branca */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra suave */
+  border-radius: 8px; /* Bordas arredondadas */
+}
+
+/* Título principal do formulário */
+.anamnese-form-title {
+  font-size: 24px; /* Equivalente a text-2xl */
+  font-weight: 700; /* Equivalente a font-bold */
+  margin-bottom: 16px; /* Equivalente a mb-4 */
+}
+
+/* Barra de progresso */
+.progress-bar-container {
+  width: 100%;
+  background-color: #e5e7eb; /* Equivalente a bg-gray-200 */
+  border-radius: 9999px; /* Bordas totalmente arredondadas */
+  height: 10px; /* Equivalente a h-2.5 */
+  margin-bottom: 16px; /* Equivalente a mb-4 */
+}
+
+.progress-bar {
+  background-color: #3b82f6; /* Equivalente a bg-blue-600 */
+  height: 100%;
+  border-radius: 9999px;
+  transition: width 0.3s ease-in-out;
+}
+
+/* Mensagens de erro e sucesso */
+.error-message {
+  color: #ef4444; /* Equivalente a text-red-500 */
+  margin-bottom: 16px; /* Equivalente a mb-4 */
+}
+
+.success-message {
+  color: #22c55e; /* Equivalente a text-green-500 */
+  margin-bottom: 16px; /* Equivalente a mb-4 */
+}
+
+.loading-message {
+  color: #3b82f6; /* Equivalente a text-blue-500 */
+  margin-bottom: 16px; /* Equivalente a mb-4 */
+}
+
+/* Estilização das seções colapsáveis */
+.section-container {
+  margin-bottom: 24px; /* Equivalente a mb-6 */
+}
+
+.section-title {
+  font-size: 20px; /* Equivalente a text-xl */
+  font-weight: 600; /* Equivalente a font-semibold */
+  cursor: pointer;
+  margin-bottom: 8px; /* Equivalente a mb-2 */
+}
+
+/* Estilização dos campos de formulário */
+.form-label {
+  display: block;
+  margin-bottom: 8px; /* Espaçamento entre labels */
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 8px; /* Equivalente a p-2 */
+  border: 1px solid #d1d5db; /* Equivalente a border-gray-300 */
+  border-radius: 4px; /* Equivalente a rounded */
+  font-size: 16px;
+}
+
+.form-input.error,
+.form-select.error {
+  border-color: #ef4444; /* Equivalente a border-red-500 */
+}
+
+.form-input[readonly] {
+  background-color: #f3f4f6; /* Equivalente a bg-gray-100 */
+}
+
+/* Mensagens de erro específicas dos campos */
+.field-error {
+  color: #ef4444; /* Equivalente a text-red-500 */
+  font-size: 14px; /* Equivalente a text-sm */
+  margin-top: 4px;
+  display: block;
+}
+
+/* Estilização dos botões */
+.button-container {
+  margin-top: 16px; /* Equivalente a mt-4 */
+  display: flex;
+  gap: 16px; /* Equivalente a space-x-4 */
+}
+
+.form-button {
+  padding: 8px 16px; /* Equivalente a px-4 py-2 */
+  border-radius: 4px; /* Equivalente a rounded */
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+.form-button.save {
+  background-color: #3b82f6; /* Equivalente a bg-blue-500 */
+}
+
+.form-button.reset {
+  background-color: #6b7280; /* Equivalente a bg-gray-500 */
+}
+
+.form-button:disabled {
+  background-color: #9ca3af; /* Equivalente a bg-gray-400 */
+  cursor: not-allowed;
+}
+
+/* Estilização para seções colapsadas */
+.section-collapsed {
+  height: 40px; /* Equivalente a h-10 */
+  overflow: hidden;
+}

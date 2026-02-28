@@ -1,0 +1,529 @@
+.AgendamentoForm {
+  max-width: 800px;
+  margin: 0 auto;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.AgendamentoForm .form-card {
+  background: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+  padding: 2rem;
+}
+
+.AgendamentoForm .form-header {
+  text-align: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--light-bg);
+}
+
+.AgendamentoForm .form-header h2 {
+  color: var(--primary-color);
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.AgendamentoForm .form-header p {
+  color: #666;
+  font-size: 1rem;
+}
+
+/* Seção de busca */
+.AgendamentoForm .paciente-search-section {
+  margin-bottom: 2rem;
+}
+
+.AgendamentoForm .paciente-search-section h3 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.AgendamentoForm .search-type {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.AgendamentoForm .search-type label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  background: var(--light-bg);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.AgendamentoForm .search-type label.active {
+  background: var(--secondary-color);
+  color: white;
+}
+
+.AgendamentoForm .search-type input[type="radio"] {
+  display: none;
+}
+
+.AgendamentoForm .search-input-group {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.AgendamentoForm .search-input {
+  flex: 1;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.AgendamentoForm .search-input:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.AgendamentoForm .search-button {
+  width: auto;
+  padding: 1rem 2rem;
+  white-space: nowrap;
+}
+
+/* Resultados da busca */
+.AgendamentoForm .search-results {
+  margin-top: 2rem;
+  max-height: 300px;
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.AgendamentoForm .search-results h4 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.AgendamentoForm .pacientes-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.AgendamentoForm .paciente-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.AgendamentoForm .paciente-card:hover {
+  border-color: var(--secondary-color);
+  transform: translateY(-2px);
+  box-shadow: var(--box-shadow);
+}
+
+.AgendamentoForm .paciente-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.AgendamentoForm .paciente-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.AgendamentoForm .paciente-info {
+  flex: 1;
+}
+
+.AgendamentoForm .paciente-nome {
+  font-weight: 600;
+  color: var(--primary-color);
+  margin-bottom: 0.3rem;
+}
+
+.AgendamentoForm .paciente-detalhes {
+  display: flex;
+  gap: 1rem;
+  font-size: 0.9rem;
+  color: #666;
+  flex-wrap: wrap;
+}
+
+.AgendamentoForm .btn-select {
+  padding: 0.5rem 1rem;
+  background: var(--secondary-color);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.AgendamentoForm .btn-select:hover {
+  background: var(--primary-color);
+}
+
+/* Link para novo paciente */
+.AgendamentoForm .new-patient-link {
+  margin-top: 2rem;
+  text-align: center;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+}
+
+.AgendamentoForm .new-patient-link p {
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+/* Paciente confirmado */
+.AgendamentoForm .paciente-confirmado {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+  border-left: 4px solid var(--success-color);
+}
+
+.AgendamentoForm .paciente-confirmado h4 {
+  color: var(--primary-color);
+  margin-bottom: 1rem;
+}
+
+.AgendamentoForm .paciente-info-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.AgendamentoForm .paciente-dados {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.AgendamentoForm .paciente-dados strong {
+  color: var(--primary-color);
+  font-size: 1.1rem;
+}
+
+/* Formulário */
+.AgendamentoForm .form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.AgendamentoForm .form-group {
+  margin-bottom: 0;
+}
+
+.AgendamentoForm .form-group.full-width {
+  grid-column: span 2;
+}
+
+.AgendamentoForm .form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--primary-color);
+  font-weight: 500;
+}
+
+.AgendamentoForm .form-group input,
+.AgendamentoForm .form-group select,
+.AgendamentoForm .form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  transition: var(--transition);
+}
+
+.AgendamentoForm .form-group input:focus,
+.AgendamentoForm .form-group select:focus,
+.AgendamentoForm .form-group textarea:focus {
+  outline: none;
+  border-color: var(--secondary-color);
+  box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.AgendamentoForm .form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Radio group */
+.AgendamentoForm .radio-group {
+  display: flex;
+  gap: 2rem;
+  padding: 0.5rem 0;
+}
+
+.AgendamentoForm .radio-group label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--border-radius);
+  background: var(--light-bg);
+  cursor: pointer;
+  transition: var(--transition);
+  margin-bottom: 0;
+}
+
+.AgendamentoForm .radio-group label.active {
+  background: var(--secondary-color);
+  color: white;
+}
+
+.AgendamentoForm .radio-group input[type="radio"] {
+  width: auto;
+  margin: 0;
+}
+
+/* DatePicker customização */
+.AgendamentoForm .react-datepicker-wrapper {
+  width: 100%;
+}
+
+.AgendamentoForm .react-datepicker__input-container input {
+  width: 100%;
+  padding: 0.8rem;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+}
+
+/* Botões */
+.AgendamentoForm .form-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 2px solid var(--light-bg);
+}
+
+.AgendamentoForm .btn-primary {
+  flex: 2;
+  padding: 1rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.AgendamentoForm .btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.AgendamentoForm .btn-primary:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.AgendamentoForm .btn-secondary {
+  flex: 1;
+  padding: 1rem;
+  background: var(--light-bg);
+  color: var(--dark-text);
+  border: none;
+  border-radius: var(--border-radius);
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.AgendamentoForm .btn-secondary:hover:not(:disabled) {
+  background: #bdc3c7;
+  transform: translateY(-2px);
+}
+
+/* Spinner pequeno */
+.AgendamentoForm .spinner-small {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+  display: inline-block;
+  margin-right: 0.5rem;
+}
+
+/* Mensagens */
+.AgendamentoForm .error-message,
+.AgendamentoForm .success-message {
+  padding: 1rem;
+  border-radius: var(--border-radius);
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  animation: slideDown 0.3s ease-out;
+}
+
+.AgendamentoForm .error-message {
+  background: #fee;
+  color: var(--danger-color);
+  border-left: 4px solid var(--danger-color);
+}
+
+.AgendamentoForm .success-message {
+  background: #e8f5e9;
+  color: var(--success-color);
+  border-left: 4px solid var(--success-color);
+}
+
+/* Scrollbar para resultados */
+.AgendamentoForm .search-results::-webkit-scrollbar {
+  width: 8px;
+}
+
+.AgendamentoForm .search-results::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.AgendamentoForm .search-results::-webkit-scrollbar-thumb {
+  background: var(--secondary-color);
+  border-radius: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .AgendamentoForm .search-type {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .AgendamentoForm .search-input-group {
+    flex-direction: column;
+  }
+  
+  .AgendamentoForm .search-button {
+    width: 100%;
+  }
+  
+  .AgendamentoForm .form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .AgendamentoForm .form-group.full-width {
+    grid-column: span 1;
+  }
+  
+  .AgendamentoForm .form-actions {
+    flex-direction: column;
+  }
+  
+  .AgendamentoForm .paciente-info-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .AgendamentoForm .radio-group {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+/* Ajustes para o DatePicker */
+.react-datepicker {
+  font-family: inherit;
+  border: 2px solid #e0e0e0;
+  border-radius: var(--border-radius);
+  box-shadow: var(--box-shadow);
+}
+
+.react-datepicker__header {
+  background-color: var(--primary-color);
+  border-bottom: none;
+  border-top-left-radius: var(--border-radius);
+  border-top-right-radius: var(--border-radius);
+  padding: 1rem;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: white;
+  font-weight: 500;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background-color: var(--secondary-color) !important;
+  color: white;
+  border-radius: 50%;
+}
+
+.react-datepicker__day:hover {
+  background-color: var(--light-bg);
+}
+
+.react-datepicker__time-container {
+  border-left: 2px solid #e0e0e0;
+}
+
+.react-datepicker__time-box {
+  border-radius: 0 0 var(--border-radius) 0;
+}
+
+.react-datepicker__time-list-item--selected {
+  background-color: var(--secondary-color) !important;
+  color: white !important;
+}
